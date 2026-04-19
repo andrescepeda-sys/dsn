@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi primera página en GitHub</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        
+        .tarjeta {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #2c3e50;
+        }
+        
+        button {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        button:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+    <div class="tarjeta">
+        <h1>¡Hola, mundo! 🌍</h1>
+        <p>Esta es mi primera página web publicada en GitHub Pages.</p>
+        <p>Voy a practicar elementos que luego puedo pasar a WordPress.</p>
+        <button id="miBoton">Haz clic aquí</button>
+    </div>
+
+    <script>
+        document.getElementById("miBoton").addEventListener("click", function() {
+            alert("¡Funciona! Este es un componente que podría replicar en WordPress");
+        });
+    </script>
+</body>
+</html>
